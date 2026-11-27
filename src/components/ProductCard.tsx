@@ -44,6 +44,7 @@ export function ProductCard({ card, priority = false, sizes = "(max-width: 760px
         <Link href={href} className="card-name">
           {name}
         </Link>
+        <p className="card-sz">{card.sizes.join(" · ")}</p>
         <div className="card-meta">
           <span className={`card-price${card.price === null ? " is-ask" : ""}`}>{formatPrice(card.price, lang)}</span>
           {card.colours.length > 1 && (

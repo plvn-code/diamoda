@@ -32,6 +32,9 @@ export default async function CatalogPage({ searchParams }: { searchParams: SP }
   const { lang, tr, pk } = await getTr();
   const q: Query = { c: one(sp.c), color: one(sp.color), sort: one(sp.sort), q: one(sp.q)?.slice(0, 60) };
   const list = query(q);
+  const fam = COLOUR_FAMILIES.find((f) => f.id === q.color);
+  // with a colour filter the card opens on the matching colour
+  const card = (p: (typeof list)[number]) => toCard(p, fam ? p.colours.find((c) => fam.match.test(c.name[0]))?.name[0] : undefined);
   const chips = [
     { id: "", name: tr("Усе", "Wszystko") },
     { id: "new", name: tr("Новинки", "Nowości") },
@@ -83,7 +86,7 @@ export default async function CatalogPage({ searchParams }: { searchParams: SP }
         ) : (
           <div className="grid cat-grid" data-grid>
             {list.map((p, i) => (
-              <ProductCard key={p.slug} card={toCard(p)} priority={i < 4} />
+              <ProductCard key={p.slug} card={card(p)} priority={i < 4} />
             ))}
           </div>
         )}

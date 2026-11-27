@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { COLOUR_FAMILIES, type Query } from "@/lib/catalog";
 import { useLang } from "@/i18n/client";
 import { IconClose } from "@/components/Icons";
@@ -16,6 +17,9 @@ export function CatalogTools({ q }: { q: Query }) {
   ];
   const [open, setOpen] = useState(false);
   const [cols, setCols] = useState<1 | 2>(2);
+  // the sheet lives in <body>: the sticky bar has backdrop-filter, which would trap position:fixed
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   useEffect(() => {
     document.querySelector("[data-grid]")?.setAttribute("data-cols", String(cols));
@@ -59,6 +63,8 @@ export function CatalogTools({ q }: { q: Query }) {
         </button>
       </div>
 
+      {mounted &&
+        createPortal(
       <div className={`sheet${open ? " is-open" : ""}`} aria-hidden={!open} inert={!open}>
         <button className="sheet-scrim" tabIndex={-1} aria-label={tr("Закрити", "Zamknij")} onClick={() => setOpen(false)} />
         <div className="sheet-panel" role="dialog" aria-modal="true" aria-label={tr("Фільтри", "Filtry")}>
@@ -100,7 +106,9 @@ export function CatalogTools({ q }: { q: Query }) {
             </button>
           </div>
         </div>
-      </div>
+      </div>,
+          document.body,
+        )}
     </div>
   );
 }

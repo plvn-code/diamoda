@@ -3223,6 +3223,69 @@ html:has(.hdr.is-hidden) .cat-bar {
   animation: float 6s ease-in-out infinite;
 }
 
+
+/* ── touch / phones ── */
+.card-sz {
+  display: none;
+}
+@media (hover: none) {
+  .card-sz {
+    display: block;
+    margin-top: 3px;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+.sw {
+  position: relative;
+}
+.sw::after {
+  content: "";
+  position: absolute;
+  inset: -8px -4px;
+}
+.drawer-foot,
+.sheet-foot {
+  padding-bottom: calc(22px + env(safe-area-inset-bottom));
+}
+.menu-panel {
+  padding-bottom: calc(32px + env(safe-area-inset-bottom));
+}
+body:has(.buybar.is-on) .ftr-legal {
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+@media (max-width: 760px) {
+  .menu-search input {
+    font-size: 16px;
+  }
+  .card-wish {
+    top: 2px;
+    right: 2px;
+    width: 42px;
+    height: 42px;
+  }
+  .chip {
+    padding: 10px 15px;
+  }
+  .sheet-panel {
+    inset: auto 0 0 0;
+    width: 100%;
+    max-height: 86svh;
+    transform: translateY(100%);
+    border-radius: 18px 18px 0 0;
+  }
+  .sheet.is-open .sheet-panel {
+    transform: none;
+  }
+  .drawer-panel {
+    width: 100%;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
