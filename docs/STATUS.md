@@ -8,7 +8,7 @@
 - Orders: without a bot → customer copies the order and sends it in Direct.
 
 ## Next
-- GitHub repo + Vercel — ask the user.
+- GitHub: github.com/plvn-code/diamoda (public, main, pushed 2026-11-28). Vercel — ask the user.
 - Telegram bot for orders (optional): @BotFather → `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
 - Domain → `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_ALLOW_INDEXING=true`.
 
