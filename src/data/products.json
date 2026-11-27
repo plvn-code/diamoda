@@ -1,0 +1,4295 @@
+[
+ {
+  "slug": "puffer-fur-hood",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Пуфер з хутряним капюшоном",
+   "Puffer z futrzanym kapturem"
+  ],
+  "price": 375,
+  "sizes": [
+   "S (S–L)",
+   "M (M–XL)"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DSOEBImiCHF_0",
+     "DSOEBImiCHF_1",
+     "DSOEBImiCHF_2",
+     "DSOEBImiCHF_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Найбажаніша модель серед пуферів у нашому асортименті.",
+   "Najbardziej pożądany model wśród naszych pufferów."
+  ],
+  "details": [
+   [
+    "Розмір S підходить на S–L, M — на M–XL",
+    "Rozmiar S pasuje na S–L, M — na M–XL"
+   ],
+   [
+    "Обʼємний капюшон з хутром",
+    "Obszerny kaptur z futerkiem"
+   ]
+  ],
+  "source": "DSOEBImiCHF",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "puffer-long",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Подовжений пуфер",
+   "Długi puffer"
+  ],
+  "price": 390,
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DRNwLxRCJZC_0",
+     "DRNwLxRCJZC_1",
+     "DRNwLxRCJZC_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Подовжена модель для тих, хто любить, щоб було тепло і при цьому гарно.",
+   "Wydłużony model dla tych, które lubią ciepło i styl jednocześnie."
+  ],
+  "details": [
+   [
+    "Капюшон, що закриває шию",
+    "Kaptur osłaniający szyję"
+   ],
+   [
+    "Вільний обʼємний крій",
+    "Luźny, obszerny krój"
+   ]
+  ],
+  "source": "DRNwLxRCJZC",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "puffer-black",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Зимовий пуфер",
+   "Zimowy puffer"
+  ],
+  "price": null,
+  "sizes": [
+   "S (S–L)",
+   "M (L–XXL)"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DRSO12oiEt5_0",
+     "DRSO12oiEt5_1",
+     "DRSO12oiEt5_2",
+     "DRSO12oiEt5_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Пуфер у базовому чорному кольорі — зручний, стильний і теплий.",
+   "Puffer w klasycznej czerni — wygodny, stylowy i ciepły."
+  ],
+  "details": [
+   [
+    "Розмір S підходить на S–L, M — на L–XXL",
+    "Rozmiar S pasuje na S–L, M — na L–XXL"
+   ],
+   [
+    "Капюшон і обʼємні рукави",
+    "Kaptur i obszerne rękawy"
+   ]
+  ],
+  "source": "DRSO12oiEt5",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "puffer-graphite",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Графітовий пуфер",
+   "Grafitowy puffer"
+  ],
+  "price": 350,
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Графіт",
+     "Grafitowy"
+    ],
+    "hex": "#4a4c51",
+    "photos": [
+     "DRNvMJ-CK9L_0",
+     "DRNvMJ-CK9L_1",
+     "DRNvMJ-CK9L_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Обʼємний, стильний та дуже теплий пуфер.",
+   "Obszerny, stylowy i bardzo ciepły puffer."
+  ],
+  "details": [
+   [
+    "Розміри S, M від виробника — підходять до XXL",
+    "Rozmiary S, M od producenta — pasują do XXL"
+   ],
+   [
+    "Капюшон",
+    "Kaptur"
+   ]
+  ],
+  "source": "DRNvMJ-CK9L",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "puffer-bio",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Пуфер з біопухом",
+   "Puffer z biopuchem"
+  ],
+  "price": 350,
+  "sizes": [
+   "S (XS–M)",
+   "M (M–XL)"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DQ9dnOjiJOP_0",
+     "DQ9dnOjiJOP_1",
+     "DQ9dnOjiJOP_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Пуфер на біопуху з водовідштовхувальної тканини.",
+   "Puffer z wypełnieniem biopuch z wodoodpornej tkaniny."
+  ],
+  "details": [
+   [
+    "Наповнення — біопух",
+    "Wypełnienie — biopuch"
+   ],
+   [
+    "Тканина водовідштовхувальна",
+    "Tkanina wodoodporna"
+   ],
+   [
+    "Капюшон з хутряною опушкою",
+    "Kaptur z futrzanym wykończeniem"
+   ]
+  ],
+  "source": "DQ9dnOjiJOP",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "wrap-jacket",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Зимова куртка на запах з поясом",
+   "Zimowa kurtka kopertowa z paskiem"
+  ],
+  "price": 270,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Темно-синій",
+     "Granatowy"
+    ],
+    "hex": "#1d2233",
+    "photos": [
+     "DR2Yi8GCEZO_0",
+     "DR2Yi8GCEZO_1",
+     "DR2Yi8GCEZO_2"
+    ]
+   },
+   {
+    "name": [
+     "Сливовий",
+     "Śliwkowy"
+    ],
+    "hex": "#4b1f33",
+    "photos": [
+     "DRkZqEFiILv_0",
+     "DRkZqEFiILv_1",
+     "DRkZqEFiILv_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Куртка на запах із поясом, який підкреслює талію.",
+   "Kurtka kopertowa z paskiem podkreślającym talię."
+  ],
+  "details": [
+   [
+    "Пояс у комплекті",
+    "Pasek w zestawie"
+   ],
+   [
+    "Стьобаний обʼємний силует",
+    "Pikowana, obszerna sylwetka"
+   ]
+  ],
+  "source": "DR2Yi8GCEZO",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "fur-collar-jacket",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Шоколадна куртка з хутром",
+   "Czekoladowa kurtka z futerkiem"
+  ],
+  "price": 220,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DRIhovxCHlF_0",
+     "DRIhovxCHlF_1",
+     "DRIhovxCHlF_2",
+     "DRIhovxCHlF_3",
+     "DRIhovxCHlF_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Доповнить образ і зігріє у холод.",
+   "Dopełni stylizację i ogrzeje w chłodne dni."
+  ],
+  "details": [
+   [
+    "Великий хутряний комір",
+    "Duży futrzany kołnierz"
+   ],
+   [
+    "Стьобана тканина з блиском",
+    "Pikowana tkanina z połyskiem"
+   ]
+  ],
+  "source": "DRIhovxCHlF",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "suede-jacket",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Замшева куртка з підкладкою",
+   "Zamszowa kurtka z podszewką"
+  ],
+  "price": 195,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Бежевий",
+     "Beżowy"
+    ],
+    "hex": "#cbb59a",
+    "photos": [
+     "DQMqZp0CGBc_0",
+     "DQMqZp0CGBc_1",
+     "DQMqZp0CGBc_2",
+     "DQMqZp0CGBc_3",
+     "DQMqZp0CGBc_4",
+     "DQMqZp0CGBc_5",
+     "DQMqZp0CGBc_6"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DQcRAkdCMCs_0",
+     "DQcRAkdCMCs_1",
+     "DQcRAkdCMCs_2",
+     "DQcRAkdCMCs_3",
+     "DQcRAkdCMCs_4"
+    ]
+   },
+   {
+    "name": [
+     "Карамель",
+     "Karmelowy"
+    ],
+    "hex": "#a0582c",
+    "photos": [
+     "DQev7HwCKhK_0",
+     "DQev7HwCKhK_1",
+     "DQev7HwCKhK_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Неймовірний хіт продажів — мʼякий та приємний на дотик замш.",
+   "Hit sprzedaży — miękki i przyjemny w dotyku zamsz."
+  ],
+  "details": [
+   [
+    "Осіння модель на підкладці",
+    "Jesienny model z podszewką"
+   ],
+   [
+    "Оверсайз з коміром",
+    "Oversize z kołnierzem"
+   ]
+  ],
+  "source": "DQMqZp0CGBc",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "parka-fur",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Парка з хутром",
+   "Parka z futrem"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "Df7inRWiIMt_0",
+     "Df7inRWiIMt_1",
+     "Df7inRWiIMt_2",
+     "Df7inRWiIMt_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Парка, яка виглядає на мільйон: розкішне обʼємне хутро та ідеальна посадка.",
+   "Parka, która wygląda na milion: obszerne futro i idealny krój."
+  ],
+  "details": [
+   [
+    "Тепла",
+    "Ciepła"
+   ],
+   [
+    "Розкішне пухнасте хутро",
+    "Luksusowe puszyste futro"
+   ]
+  ],
+  "source": "Df7inRWiIMt",
+  "isNew": true,
+  "bestseller": false
+ },
+ {
+  "slug": "white-fur-coat",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Біла шубка",
+   "Białe futerko"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Білий",
+     "Biały"
+    ],
+    "hex": "#f7f5f2",
+    "photos": [
+     "Df6mblfiEUm_0",
+     "Df6mblfiEUm_1",
+     "Df6mblfiEUm_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Розкішна, пухнаста та неймовірно стильна.",
+   "Luksusowe, puszyste i niezwykle stylowe."
+  ],
+  "details": [
+   [
+    "Вкорочена модель з широким коміром",
+    "Krótki model z szerokim kołnierzem"
+   ]
+  ],
+  "source": "Df6mblfiEUm",
+  "isNew": true,
+  "bestseller": false
+ },
+ {
+  "slug": "leather-jacket-waist",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Шкірянка з акцентом на талії",
+   "Kurtka skórzana z akcentem w talii"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DegwaEviKGU_0",
+     "DegwaEviKGU_1",
+     "DegwaEviKGU_2",
+     "DegwaEviKGU_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Та сама шкірянка, яка робить навіть найпростіший образ дорогим.",
+   "Ta kurtka sprawi, że najprostsza stylizacja wygląda drogo."
+  ],
+  "details": [
+   [
+    "Акцент на талії",
+    "Akcent w talii"
+   ],
+   [
+    "Обʼємні рукави",
+    "Obszerne rękawy"
+   ],
+   [
+    "Пасує до джинсів, спідниць і суконь",
+    "Pasuje do jeansów, spódnic i sukienek"
+   ]
+  ],
+  "source": "DegwaEviKGU",
+  "isNew": true,
+  "bestseller": false
+ },
+ {
+  "slug": "grey-biker",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Сіра косуха",
+   "Szara ramoneska"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Сірий",
+     "Szary"
+    ],
+    "hex": "#8f8f8f",
+    "photos": [
+     "DWb5qfCiII6_0",
+     "DWb5qfCiII6_1",
+     "DWb5qfCiII6_2",
+     "DWb5qfCiII6_3"
+    ]
+   }
+  ],
+  "lead": [
+   "База, яка завжди виглядає дорого і впевнено.",
+   "Baza, która zawsze wygląda drogo i pewnie."
+  ],
+  "details": [
+   [
+    "Ефект потертої шкіри",
+    "Efekt przecieranej skóry"
+   ],
+   [
+    "Пасує до джинсів, костюмів і суконь",
+    "Pasuje do jeansów, kompletów i sukienek"
+   ]
+  ],
+  "source": "DWb5qfCiII6",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "black-bomber",
+  "category": "outerwear",
+  "also": [],
+  "name": [
+   "Чорний бомбер",
+   "Czarny bomber"
+  ],
+  "price": 195,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DV0gvWWiHD3_0",
+     "DV0gvWWiHD3_1",
+     "DV0gvWWiHD3_2",
+     "DV0gvWWiHD3_3",
+     "DV0gvWWiHD3_4"
+    ]
+   }
+  ],
+  "lead": [
+   "База, яка ніколи не підведе — на прохолодні ранки та вечори.",
+   "Baza, która nigdy nie zawiedzie — na chłodne poranki i wieczory."
+  ],
+  "details": [
+   [
+    "Легкий і зручний",
+    "Lekki i wygodny"
+   ],
+   [
+    "Пасує до джинсів, костюмів і суконь",
+    "Pasuje do jeansów, dresów i sukienek"
+   ]
+  ],
+  "source": "DV0gvWWiHD3",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "blazer",
+  "category": "jackets",
+  "also": [],
+  "name": [
+   "Піджак",
+   "Marynarka"
+  ],
+  "price": 160,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DO1ROtTiNnf_0",
+     "DO1ROtTiNnf_1",
+     "DO1ROtTiNnf_2"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DO1l_vsiHg7_0",
+     "DO1l_vsiHg7_1",
+     "DO1l_vsiHg7_2",
+     "DPCg6nJiJ7U_0",
+     "DPCg6nJiJ7U_1",
+     "DPCg6nJiJ7U_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Стриманий, стильний і нічого зайвого — на побачення, в офіс чи на прогулянку.",
+   "Stonowana, stylowa, bez zbędnych detali — na randkę, do biura i na spacer."
+  ],
+  "details": [
+   [
+    "Розміри S–L",
+    "Rozmiary S–L"
+   ],
+   [
+    "Чорний і шоколадний",
+    "Czarny i czekoladowy"
+   ]
+  ],
+  "source": "DO1ROtTiNnf",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "vest-cropped",
+  "category": "jackets",
+  "also": [],
+  "name": [
+   "Укорочена жилетка",
+   "Krótka kamizelka"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DWOMEFqiLU5_0",
+     "DWOMEFqiLU5_1",
+     "DWOMEFqiLU5_2"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DWeWgzsCNQt_0",
+     "DWeWgzsCNQt_1",
+     "DWeWgzsCNQt_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Елемент, який додає «вау» навіть базовому луку.",
+   "Element, który dodaje „wow” nawet bazowej stylizacji."
+  ],
+  "details": [
+   [
+    "Укорочений фасон підкреслює талію",
+    "Krótki fason podkreśla talię"
+   ],
+   [
+    "Легка — ідеальна на весну",
+    "Lekka — idealna na wiosnę"
+   ]
+  ],
+  "source": "DWOMEFqiLU5",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "vest-long",
+  "category": "jackets",
+  "also": [],
+  "name": [
+   "Подовжена жилетка на затяжках",
+   "Długa kamizelka ze ściągaczem"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Білий",
+     "Biały"
+    ],
+    "hex": "#f7f5f2",
+    "photos": [
+     "DWUWSqPCEgq_0",
+     "DWUWSqPCEgq_1",
+     "DWUWSqPCEgq_2"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DV6aTy7CNBr_0",
+     "DV6aTy7CNBr_1",
+     "DV6aTy7CNBr_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Затяжка на талії дозволяє регулювати посадку — вільно або по фігурі.",
+   "Ściągacz w talii pozwala regulować krój — luźno albo dopasowanie."
+  ],
+  "details": [
+   [
+    "Регулюй посадку під себе",
+    "Regulujesz krój pod siebie"
+   ],
+   [
+    "Пасує до джинсів і спортивних костюмів",
+    "Pasuje do jeansów i dresów"
+   ]
+  ],
+  "source": "DWUWSqPCEgq",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "warm-suit-waist",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Утеплений костюм з резинкою на талії",
+   "Ocieplany dres z gumką w talii"
+  ],
+  "price": 185,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожевий",
+     "Różowy"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DQerOzyCPK__0",
+     "DQerOzyCPK__1",
+     "DQerOzyCPK__2",
+     "DQerOzyCPK__3",
+     "DQerOzyCPK__4",
+     "DQerOzyCPK__5",
+     "DQerOzyCPK__6",
+     "DQerOzyCPK__7"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DQ5B8DUiCDB_0",
+     "DQ5B8DUiCDB_1",
+     "DQ5B8DUiCDB_2",
+     "DQ5B8DUiCDB_3",
+     "DQ5B8DUiCDB_4"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DQcVvYxiPXu_0",
+     "DQcVvYxiPXu_1",
+     "DQcVvYxiPXu_2",
+     "DQcVvYxiPXu_3",
+     "DQcVvYxiPXu_4",
+     "DQcVvYxiPXu_5"
+    ]
+   }
+  ],
+  "lead": [
+   "Підкреслить силует і зігріє краще, ніж твій колишній.",
+   "Podkreśli sylwetkę i ogrzeje lepiej niż twój były."
+  ],
+  "details": [
+   [
+    "Утеплений",
+    "Ocieplany"
+   ],
+   [
+    "Резинка на талії",
+    "Gumka w talii"
+   ],
+   [
+    "Куліски на штанах",
+    "Ściągacze w nogawkach"
+   ]
+  ],
+  "source": "DQerOzyCPK_",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "suit-whatever",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Утеплений костюм Whatever",
+   "Ocieplany dres Whatever"
+  ],
+  "price": 195,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DQ6OMeviIQq_0",
+     "DQ6OMeviIQq_1",
+     "DQ6OMeviIQq_2",
+     "DQ6OMeviIQq_3"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DQcdFXGiMbH_0",
+     "DQcdFXGiMbH_1",
+     "DQcdFXGiMbH_2",
+     "DQcdFXGiMbH_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Трендовий фасон із утепленням — носитимеш щодня.",
+   "Modny fason z ociepleniem — będziesz go nosić codziennie."
+  ],
+  "details": [
+   [
+    "Турецька якість",
+    "Turecka jakość"
+   ],
+   [
+    "Кофта на коміру-стійці з блискавкою",
+    "Bluza ze stójką na suwak"
+   ]
+  ],
+  "source": "DQ6OMeviIQq",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "fleece-suit-beige",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Костюм на флісі",
+   "Dres na polarze"
+  ],
+  "price": 195,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Бежевий",
+     "Beżowy"
+    ],
+    "hex": "#cbb59a",
+    "photos": [
+     "DQcMsIPCJE4_0",
+     "DQcMsIPCJE4_1",
+     "DQcMsIPCJE4_2",
+     "DQcMsIPCJE4_3",
+     "DQcMsIPCJE4_4",
+     "DQcMsIPCJE4_5"
+    ]
+   }
+  ],
+  "lead": [
+   "Неймовірно гарний та теплий — готовий образ на кожен день.",
+   "Piękny i ciepły — gotowa stylizacja na co dzień."
+  ],
+  "details": [
+   [
+    "Фліс усередині",
+    "Polar w środku"
+   ],
+   [
+    "Штани на кулісках",
+    "Spodnie ze ściągaczami"
+   ]
+  ],
+  "source": "DQcMsIPCJE4",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "fleece-suit-club",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Костюм на флісі Le Club",
+   "Dres na polarze Le Club"
+  ],
+  "price": 220,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DR0SYHriOug_0",
+     "DR0SYHriOug_1",
+     "DR0SYHriOug_2",
+     "DR0SYHriOug_3"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DR2XxO8iPRi_0",
+     "DR2XxO8iPRi_1",
+     "DR2XxO8iPRi_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Спортивний костюм, у якому виглядаєш розкішно та дорого.",
+   "Dres, w którym wyglądasz luksusowo i drogo."
+  ],
+  "details": [
+   [
+    "Фліс усередині",
+    "Polar w środku"
+   ],
+   [
+    "Вишивка на грудях",
+    "Haft na piersi"
+   ]
+  ],
+  "source": "DR0SYHriOug",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "fleece-suit-apres",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Костюм на флісі Après",
+   "Dres na polarze Après"
+  ],
+  "price": 220,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DSDc0I0iGX3_0",
+     "DSDc0I0iGX3_1",
+     "DSDc0I0iGX3_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Спортивний костюм на флісі з написом Après Course.",
+   "Dres na polarze z napisem Après Course."
+  ],
+  "details": [
+   [
+    "Фліс усередині",
+    "Polar w środku"
+   ],
+   [
+    "Кофта з коміром на блискавці",
+    "Bluza z kołnierzem na suwak"
+   ]
+  ],
+  "source": "DSDc0I0iGX3",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "warm-suit-palazzo",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Утеплений костюм з палацо",
+   "Ocieplany dres z palazzo"
+  ],
+  "price": 210,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DSDYGeaiFYb_0",
+     "DSDYGeaiFYb_1",
+     "DSDYGeaiFYb_2",
+     "DSDYGeaiFYb_3",
+     "DSDYGeaiFYb_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Повністю утеплений: укорочена кофтинка та штани палацо.",
+   "W pełni ocieplany: krótka bluza i spodnie palazzo."
+  ],
+  "details": [
+   [
+    "Штани можна затягнути кулісами — як джогери",
+    "Spodnie można ściągnąć — jak joggery"
+   ],
+   [
+    "Вишивка на кофті",
+    "Haft na bluzie"
+   ]
+  ],
+  "source": "DSDYGeaiFYb",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "knit-three-belt",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Вʼязаний костюм-трійка з кардиганом",
+   "Dziany komplet trzyczęściowy z kardiganem"
+  ],
+  "price": 210,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Мокко",
+     "Mokka"
+    ],
+    "hex": "#8a6c58",
+    "photos": [
+     "DQ5BET3CHL8_0",
+     "DQ5BET3CHL8_1",
+     "DQ5BET3CHL8_2",
+     "DQ5BET3CHL8_3",
+     "DQ5BET3CHL8_4"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DQcCKv1CHe9_0",
+     "DQcCKv1CHe9_1",
+     "DQcCKv1CHe9_2",
+     "DQcCKv1CHe9_3",
+     "DQcCKv1CHe9_4",
+     "DQcCKv1CHe9_5"
+    ]
+   },
+   {
+    "name": [
+     "Сірий",
+     "Szary"
+    ],
+    "hex": "#8f8f8f",
+    "photos": [
+     "DPy0cI9iET5_0",
+     "DPy0cI9iET5_1",
+     "DPy0cI9iET5_2",
+     "DPy0cI9iET5_3",
+     "DPy0cI9iET5_4",
+     "DPy0cI9iET5_5"
+    ]
+   }
+  ],
+  "lead": [
+   "Топ, штани та кардиган з поясом — тепло, комфортно і стильно.",
+   "Top, spodnie i kardigan z paskiem — ciepło, wygodnie i stylowo."
+  ],
+  "details": [
+   [
+    "Три речі в комплекті",
+    "Trzy rzeczy w zestawie"
+   ],
+   [
+    "Кардиган з поясом",
+    "Kardigan z paskiem"
+   ],
+   [
+    "Три кольори",
+    "Trzy kolory"
+   ]
+  ],
+  "source": "DQ5BET3CHL8",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "knit-zip-suit",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Вʼязаний костюм на блискавці",
+   "Dziany komplet na suwak"
+  ],
+  "price": 185,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DQMfyy-iJzG_0",
+     "DQMfyy-iJzG_1",
+     "DQMfyy-iJzG_2",
+     "DQMfyy-iJzG_3",
+     "DQMfyy-iJzG_4",
+     "DQMfyy-iJzG_5"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DP_v0kGiGB3_0",
+     "DP_v0kGiGB3_1",
+     "DP_v0kGiGB3_2",
+     "DP_v0kGiGB3_3",
+     "DP_v0kGiGB3_4",
+     "DP_v0kGiGB3_5",
+     "DP_v0kGiGB3_6"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DP9KyEUiBjR_0",
+     "DP9KyEUiBjR_1",
+     "DP9KyEUiBjR_2",
+     "DP9KyEUiBjR_3",
+     "DP9KyEUiBjR_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Теплий вʼязаний костюм — тренд цієї осені.",
+   "Ciepły dziany komplet — trend tej jesieni."
+  ],
+  "details": [
+   [
+    "Оверсайз — підійде від S до XXL",
+    "Oversize — pasuje od S do XXL"
+   ],
+   [
+    "Кофта з капюшоном на блискавці",
+    "Bluza z kapturem na suwak"
+   ]
+  ],
+  "source": "DQMfyy-iJzG",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "slit-sweater-suit",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Костюм із розрізом на светрі",
+   "Komplet z rozcięciem na swetrze"
+  ],
+  "price": 160,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DO1bd42iKig_0",
+     "DO1bd42iKig_1",
+     "DO1bd42iKig_2",
+     "DO1bd42iKig_3"
+    ]
+   },
+   {
+    "name": [
+     "Бордо",
+     "Bordowy"
+    ],
+    "hex": "#5e1420",
+    "photos": [
+     "DP3LQBdCERy_0",
+     "DP3LQBdCERy_1",
+     "DP3LQBdCERy_2",
+     "DP3LQBdCERy_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Вибуховий костюм: розріз на светрі та утягуючий пояс на штанах.",
+   "Wybuchowy komplet: rozcięcie na swetrze i modelujący pas w spodniach."
+  ],
+  "details": [
+   [
+    "Довгий светр з розрізом",
+    "Długi sweter z rozcięciem"
+   ],
+   [
+    "Утягуючий пояс на штанах",
+    "Modelujący pas w spodniach"
+   ]
+  ],
+  "source": "DO1bd42iKig",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "knit-zip-grey",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Трикотажний костюм",
+   "Komplet dzianinowy"
+  ],
+  "price": 180,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Світло-сірий",
+     "Jasnoszary"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DO1oKEmiDYS_0",
+     "DO1oKEmiDYS_1",
+     "DO1oKEmiDYS_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Зручний, вишуканий і неймовірно приємний на дотик.",
+   "Wygodny, elegancki i niezwykle przyjemny w dotyku."
+  ],
+  "details": [
+   [
+    "Кофта на блискавці з коміром",
+    "Bluza na suwak z kołnierzem"
+   ],
+   [
+    "Широкі штани",
+    "Szerokie spodnie"
+   ]
+  ],
+  "source": "DO1oKEmiDYS",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "polo-skirt-set",
+  "category": "suits",
+  "also": [
+   "dresses"
+  ],
+  "name": [
+   "Костюм поло + спідниця",
+   "Komplet polo + spódnica"
+  ],
+  "price": 140,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DPByB-ziPAV_0",
+     "DPByB-ziPAV_1",
+     "DPByB-ziPAV_2",
+     "DPByB-ziPAV_3",
+     "DPByB-ziPAV_4",
+     "DPByB-ziPAV_5"
+    ]
+   },
+   {
+    "name": [
+     "Бежевий",
+     "Beżowy"
+    ],
+    "hex": "#cbb59a",
+    "photos": [
+     "DPCeCX-iNV8_0",
+     "DPCeCX-iNV8_1",
+     "DPCeCX-iNV8_2",
+     "DPCeCX-iNV8_3",
+     "DPCeCX-iNV8_4",
+     "DPCeCX-iNV8_5"
+    ]
+   },
+   {
+    "name": [
+     "Капучино",
+     "Cappuccino"
+    ],
+    "hex": "#b08d72",
+    "photos": [
+     "DSaWx_eCJ7u_0",
+     "DSaWx_eCJ7u_1",
+     "DSaWx_eCJ7u_2"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DSab1X1CA5P_0",
+     "DSab1X1CA5P_1",
+     "DSab1X1CA5P_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Найчастіший запит у нашому Direct — реально круто сідає як на S, так і на L.",
+   "Najczęstsze pytanie w naszym Direct — świetnie leży zarówno na S, jak i na L."
+  ],
+  "details": [
+   [
+    "Поло та спідниця з контрастним краєм",
+    "Polo i spódnica z kontrastowym brzegiem"
+   ],
+   [
+    "Чотири кольори",
+    "Cztery kolory"
+   ]
+  ],
+  "source": "DPByB-ziPAV",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "knit-blouse-skirt",
+  "category": "suits",
+  "also": [
+   "dresses"
+  ],
+  "name": [
+   "Комплект блузка + спідниця",
+   "Komplet bluzka + spódnica"
+  ],
+  "price": 180,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Бежевий",
+     "Beżowy"
+    ],
+    "hex": "#cbb59a",
+    "photos": [
+     "DSNoWILiKLH_0",
+     "DSNoWILiKLH_1",
+     "DSNoWILiKLH_2"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DSNvf4QCOZC_0",
+     "DSNvf4QCOZC_1",
+     "DSNvf4QCOZC_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Вишуканий комплект з якісного трикотажу.",
+   "Elegancki komplet z wysokiej jakości dzianiny."
+  ],
+  "details": [
+   [
+    "Блузка з баскою і ґудзиками",
+    "Bluzka z baskinką i guzikami"
+   ],
+   [
+    "Довга спідниця",
+    "Długa spódnica"
+   ]
+  ],
+  "source": "DSNoWILiKLH",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "cardigan-skirt-set",
+  "category": "suits",
+  "also": [
+   "dresses"
+  ],
+  "name": [
+   "Комплект кофтинка + спідничка",
+   "Komplet sweterek + spódniczka"
+  ],
+  "price": 165,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DSabDl6CN6M_0",
+     "DSabDl6CN6M_1",
+     "DSabDl6CN6M_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Елегантний комплект з якісного турецького трикотажу.",
+   "Elegancki komplet z tureckiej dzianiny."
+  ],
+  "details": [
+   [
+    "Контрастні рюші",
+    "Kontrastowe falbanki"
+   ],
+   [
+    "Як виглядати дорого і не переплачувати",
+    "Jak wyglądać drogo i nie przepłacać"
+   ]
+  ],
+  "source": "DSabDl6CN6M",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "three-piece-skirt",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Костюм-трійка зі спідницею та кардиганом",
+   "Komplet ze spódnicą i kardiganem"
+  ],
+  "price": 170,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DPDei22CJC9_0",
+     "DPDei22CJC9_1",
+     "DPDei22CJC9_2",
+     "DPDei22CJC9_3",
+     "DPDei22CJC9_4",
+     "DPDei22CJC9_5",
+     "DPDei22CJC9_6"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DPCfeesiGqb_0",
+     "DPCfeesiGqb_1",
+     "DPCfeesiGqb_2",
+     "DPCfeesiGqb_3",
+     "DPCfeesiGqb_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Кофтинка зі спідницею + довгий кардиган.",
+   "Bluzka ze spódnicą + długi kardigan."
+  ],
+  "details": [
+   [
+    "Три речі в комплекті",
+    "Trzy rzeczy w zestawie"
+   ],
+   [
+    "Чорний і шоколадний",
+    "Czarny i czekoladowy"
+   ]
+  ],
+  "source": "DPDei22CJC9",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "velour-three",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Велюровий костюм-трійка",
+   "Welurowy komplet trzyczęściowy"
+  ],
+  "price": 180,
+  "sizes": [
+   "XS–S",
+   "M–L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DV1JHZQCGDU_0",
+     "DV1JHZQCGDU_1",
+     "DV1JHZQCGDU_2",
+     "DV1JHZQCGDU_3"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DVtVZdLiCBb_0",
+     "DVtVZdLiCBb_1",
+     "DVtVZdLiCBb_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Мʼякий велюр красиво лягає по фігурі — комфорт, який виглядає розкішно.",
+   "Miękki welur pięknie układa się na sylwetce — komfort, który wygląda luksusowo."
+  ],
+  "details": [
+   [
+    "Кофта, топ і штани",
+    "Bluza, top i spodnie"
+   ],
+   [
+    "Носіть разом або окремо",
+    "Noś razem lub osobno"
+   ]
+  ],
+  "source": "DV1JHZQCGDU",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "velour-bandeau",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Велюровий костюм з топом бандо",
+   "Welurowy komplet z topem bandeau"
+  ],
+  "price": 220,
+  "sizes": [
+   "XS–S",
+   "M–L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Лимонний",
+     "Cytrynowy"
+    ],
+    "hex": "#e6df8a",
+    "photos": [
+     "DVqZLhGCE6c_0",
+     "DVqZLhGCE6c_1",
+     "DVqZLhGCE6c_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Кофта на блискавці з кантом, топ бандо та штани на кнопках по боках.",
+   "Bluza na suwak z lamówką, top bandeau i spodnie z napami po bokach."
+  ],
+  "details": [
+   [
+    "Кофта вкорочена",
+    "Krótka bluza"
+   ],
+   [
+    "Топ на резинці",
+    "Top na gumce"
+   ],
+   [
+    "Штани на кнопках",
+    "Spodnie z napami"
+   ]
+  ],
+  "source": "DVqZLhGCE6c",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "velour-barbie",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Велюровий костюм Barbie",
+   "Welurowy dres Barbie"
+  ],
+  "price": null,
+  "sizes": [
+   "XS–M",
+   "M–L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожевий",
+     "Różowy"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DVoKyCwjJrX_0",
+     "DVoKyCwjJrX_1",
+     "DVoKyCwjJrX_2",
+     "DVoKyCwjJrX_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Рожевий настрій, який неможливо не помітити.",
+   "Różowy nastrój, którego nie da się przeoczyć."
+  ],
+  "details": [
+   [
+    "Мʼякий велюр",
+    "Miękki welur"
+   ],
+   [
+    "Кофта з капюшоном",
+    "Bluza z kapturem"
+   ]
+  ],
+  "source": "DVoKyCwjJrX",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "total-pink",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Костюм Total pink",
+   "Komplet Total pink"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожевий",
+     "Różowy"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DV6GmHdCKQE_0",
+     "DV6GmHdCKQE_1",
+     "DV6GmHdCKQE_2",
+     "DV6GmHdCKQE_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Мʼякий і легкий — від ранкової кави до вечірніх прогулянок.",
+   "Miękki i lekki — od porannej kawy po wieczorne spacery."
+  ],
+  "details": [
+   [
+    "Топ, кофта і штани",
+    "Top, bluza i spodnie"
+   ]
+  ],
+  "source": "DV6GmHdCKQE",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "velour-hood-black",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Велюровий костюм з капюшоном",
+   "Welurowy dres z kapturem"
+  ],
+  "price": 150,
+  "sizes": [
+   "XS–M",
+   "M–L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DUiWarfCLeO_0",
+     "DUiWarfCLeO_1",
+     "DUiWarfCLeO_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Широкі штани та вкорочена кофта на блискавці.",
+   "Szerokie spodnie i krótka bluza na suwak."
+  ],
+  "details": [
+   [
+    "Вільний капюшон",
+    "Luźny kaptur"
+   ],
+   [
+    "Манжети з прорізом для пальця",
+    "Mankiety z otworem na kciuk"
+   ]
+  ],
+  "source": "DUiWarfCLeO",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "coral-suit",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Кораловий костюм",
+   "Koralowy komplet"
+  ],
+  "price": 145,
+  "sizes": [
+   "XS–M",
+   "L–XXL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Кораловий",
+     "Koralowy"
+    ],
+    "hex": "#e0473a",
+    "photos": [
+     "DVu_Gn_CANX_0",
+     "DVu_Gn_CANX_1",
+     "DVu_Gn_CANX_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Опущені плечі підкреслюють лінію шиї, а колір додає свіжості.",
+   "Opuszczone ramiona podkreślają linię szyi, a kolor dodaje świeżości."
+  ],
+  "details": [
+   [
+    "Опущені плечі",
+    "Opuszczone ramiona"
+   ],
+   [
+    "Широкі штани",
+    "Szerokie spodnie"
+   ]
+  ],
+  "source": "DVu_Gn_CANX",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "knit-premium",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Трикотажний костюм преміум",
+   "Komplet dzianinowy premium"
+  ],
+  "price": 180,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DVhC4R7CN0F_0",
+     "DVhC4R7CN0F_1",
+     "DVhC4R7CN0F_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Готовий образ на кожен день — стиль і комфорт водночас.",
+   "Gotowa stylizacja na co dzień — styl i komfort."
+  ],
+  "details": [
+   [
+    "Кофтинка з подвійним замком",
+    "Bluzka z podwójnym suwakiem"
+   ],
+   [
+    "Штани на резинці",
+    "Spodnie na gumce"
+   ]
+  ],
+  "source": "DVhC4R7CN0F",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "sequin-suit",
+  "category": "suits",
+  "also": [],
+  "name": [
+   "Брючний костюм з блискітками",
+   "Komplet ze spodniami z cekinami"
+  ],
+  "price": 220,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DR2VO1OCE3Y_0",
+     "DR2VO1OCE3Y_1",
+     "DR2VO1OCE3Y_2",
+     "DR2VO1OCE3Y_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Святковий костюм на зимові свята, вечірки чи корпоратив.",
+   "Świąteczny komplet na zimowe święta, imprezy i firmowe wyjścia."
+  ],
+  "details": [
+   [
+    "Універсальний розмір S–L",
+    "Rozmiar uniwersalny S–L"
+   ],
+   [
+    "Піджак і штани",
+    "Marynarka i spodnie"
+   ]
+  ],
+  "source": "DR2VO1OCE3Y",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "zip-sweater",
+  "category": "knit",
+  "also": [],
+  "name": [
+   "Светр на замку з широким коміром",
+   "Sweter na suwak z szerokim kołnierzem"
+  ],
+  "price": 120,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DO1Uj62iJp6_0",
+     "DO1Uj62iJp6_1",
+     "DO1Uj62iJp6_2",
+     "DO1Uj62iJp6_3",
+     "DO1Uj62iJp6_4",
+     "DO1Uj62iJp6_5"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DPCK3OdCHAX_0",
+     "DPCK3OdCHAX_1",
+     "DPCK3OdCHAX_2",
+     "DPCK3OdCHAX_3",
+     "DPCK3OdCHAX_4",
+     "DPCK3OdCHAX_5"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DP_zeYJiDnK_6",
+     "DP_zeYJiDnK_5",
+     "DP_zeYJiDnK_0"
+    ]
+   }
+  ],
+  "lead": [
+   "Кофтинка, яку всі шукають цієї осені — тепла, комфортна та вишукана.",
+   "Sweterek, którego wszystkie szukają tej jesieni — ciepły i elegancki."
+  ],
+  "details": [
+   [
+    "Вкорочений фасон",
+    "Krótki fason"
+   ],
+   [
+    "Широкий комірець",
+    "Szeroki kołnierz"
+   ],
+   [
+    "Три кольори",
+    "Trzy kolory"
+   ]
+  ],
+  "source": "DO1Uj62iJp6",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "warm-sweater",
+  "category": "knit",
+  "also": [],
+  "name": [
+   "Теплий светр",
+   "Ciepły sweter"
+  ],
+  "price": 130,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Бордо",
+     "Bordowy"
+    ],
+    "hex": "#5e1420",
+    "photos": [
+     "DPCiDNYCLzZ_0",
+     "DPCiDNYCLzZ_1",
+     "DPCiDNYCLzZ_2",
+     "DPCiDNYCLzZ_3",
+     "DPCiDNYCLzZ_4",
+     "DPCiDNYCLzZ_5",
+     "DPCiDNYCLzZ_6"
+    ]
+   },
+   {
+    "name": [
+     "Бежевий",
+     "Beżowy"
+    ],
+    "hex": "#cbb59a",
+    "photos": [
+     "DPCgkdliC3S_0",
+     "DPCgkdliC3S_1",
+     "DPCgkdliC3S_2",
+     "DPCgkdliC3S_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Базова річ на осінь і яскравий акцент у гардеробі.",
+   "Baza na jesień i wyrazisty akcent w szafie."
+  ],
+  "details": [
+   [
+    "Оверсайз",
+    "Oversize"
+   ],
+   [
+    "Бордовий і бежевий",
+    "Bordowy i beżowy"
+   ]
+  ],
+  "source": "DPCiDNYCLzZ",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "fluffy-cardigan",
+  "category": "knit",
+  "also": [],
+  "name": [
+   "Пухнастий кардиган",
+   "Puszysty kardigan"
+  ],
+  "price": 160,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DP3RBzlCK2y_0",
+     "DP3RBzlCK2y_1",
+     "DP3RBzlCK2y_2",
+     "DP3RBzlCK2y_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Холодними сірими днями зігріє та додасть яскравості образу.",
+   "W chłodne dni ogrzeje i doda stylizacji blasku."
+  ],
+  "details": [
+   [
+    "Довга модель",
+    "Długi model"
+   ]
+  ],
+  "source": "DP3RBzlCK2y",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "distressed-sweater",
+  "category": "knit",
+  "also": [],
+  "name": [
+   "Светр з ефектом потертості",
+   "Sweter z efektem przetarcia"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Сірий",
+     "Szary"
+    ],
+    "hex": "#8f8f8f",
+    "photos": [
+     "DgIgc74iHmH_0",
+     "DgIgc74iHmH_1",
+     "DgIgc74iHmH_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Для тих, хто любить небанальні речі та хоче виділятися.",
+   "Dla tych, które lubią nieoczywiste rzeczy."
+  ],
+  "details": [
+   [
+    "Ефект вінтажного деніму",
+    "Efekt vintage denimu"
+   ],
+   [
+    "Декоративні прорізи",
+    "Dekoracyjne rozcięcia"
+   ],
+   [
+    "Oversize",
+    "Oversize"
+   ]
+  ],
+  "source": "DgIgc74iHmH",
+  "isNew": true,
+  "bestseller": false
+ },
+ {
+  "slug": "lace-sweater",
+  "category": "knit",
+  "also": [],
+  "name": [
+   "Oversize-светр з мереживом",
+   "Sweter oversize z koronką"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "Df5CojZiLPw_0",
+     "Df5CojZiLPw_1",
+     "Df5CojZiLPw_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Базова річ, яка зовсім не нудна.",
+   "Bazowa rzecz, która wcale nie jest nudna."
+  ],
+  "details": [
+   [
+    "Мереживні вставки",
+    "Koronkowe wstawki"
+   ],
+   [
+    "Пасує до спідниць, шортів і високих чобіт",
+    "Pasuje do spódnic, szortów i wysokich kozaków"
+   ]
+  ],
+  "source": "Df5CojZiLPw",
+  "isNew": true,
+  "bestseller": false
+ },
+ {
+  "slug": "dress-cardigan",
+  "category": "knit",
+  "also": [
+   "dresses"
+  ],
+  "name": [
+   "Комплект плаття з кардиганом",
+   "Komplet sukienka z kardiganem"
+  ],
+  "price": 190,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DQpfZD0CIxW_0",
+     "DQpfZD0CIxW_1",
+     "DQpfZD0CIxW_2",
+     "DQpfZD0CIxW_3",
+     "DQpfZD0CIxW_4",
+     "DQpfZD0CIxW_5",
+     "DQpfZD0CIxW_6"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DPy6JfBCFxX_0",
+     "DPy6JfBCFxX_1",
+     "DPy6JfBCFxX_2",
+     "DPy6JfBCFxX_3",
+     "DPy6JfBCFxX_4",
+     "DPy6JfBCFxX_5"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DQMiDlxCOOu_0",
+     "DQMiDlxCOOu_1",
+     "DQMiDlxCOOu_2",
+     "DQMiDlxCOOu_3",
+     "DQMiDlxCOOu_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Стильний та вишуканий готовий образ.",
+   "Stylowa i elegancka gotowa stylizacja."
+  ],
+  "details": [
+   [
+    "Сукня-майка і довгий кардиган",
+    "Sukienka bez rękawów i długi kardigan"
+   ],
+   [
+    "Розріз на сукні",
+    "Rozcięcie na sukience"
+   ]
+  ],
+  "source": "DQpfZD0CIxW",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "plaid-shirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Сорочка в клітинку",
+   "Koszula w kratę"
+  ],
+  "price": 120,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожева",
+     "Różowa"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DOzCrJUiC_X_0",
+     "DOzCrJUiC_X_1",
+     "DOzCrJUiC_X_2",
+     "DOzCrJUiC_X_3"
+    ]
+   },
+   {
+    "name": [
+     "Сіра",
+     "Szara"
+    ],
+    "hex": "#8f8f8f",
+    "photos": [
+     "DOzK8MGiIgt_0",
+     "DOzK8MGiIgt_1",
+     "DOzK8MGiIgt_2",
+     "DOzK8MGiIgt_3",
+     "DOzK8MGiIgt_4",
+     "DOzK8MGiIgt_5"
+    ]
+   },
+   {
+    "name": [
+     "Капучино",
+     "Cappuccino"
+    ],
+    "hex": "#b08d72",
+    "photos": [
+     "DPB-mcWCAok_0",
+     "DPB-mcWCAok_1",
+     "DPB-mcWCAok_2",
+     "DPB-mcWCAok_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Наш бестселер — розлітаються дуже швидко.",
+   "Nasz bestseller — znikają bardzo szybko."
+  ],
+  "details": [
+   [
+    "Оверсайз",
+    "Oversize"
+   ],
+   [
+    "Розміри S–L",
+    "Rozmiary S–L"
+   ]
+  ],
+  "source": "DPD_CgGiGxd",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "crystal-shirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Сорочка в клітинку з камінчиками",
+   "Koszula w kratę z kryształkami"
+  ],
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowa"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DWZFnhsCD-T_0",
+     "DWZFnhsCD-T_1",
+     "DWZFnhsCD-T_2"
+    ]
+   },
+   {
+    "name": [
+     "Рожево-синя",
+     "Różowo-niebieska"
+    ],
+    "hex": "#e0508c",
+    "photos": [
+     "DW34ECrCChW_0",
+     "DW34ECrCChW_1",
+     "DW34ECrCChW_2",
+     "DW34ECrCChW_3"
+    ]
+   },
+   {
+    "name": [
+     "Чорно-біла",
+     "Czarno-biała"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DW_bxk3CI5R_0",
+     "DW_bxk3CI5R_1",
+     "DW_bxk3CI5R_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Камінчики красиво переливаються на світлі.",
+   "Kryształki pięknie mienią się w świetle."
+  ],
+  "details": [
+   [
+    "Носи вільно або під пояс",
+    "Noś luźno albo z paskiem"
+   ],
+   [
+    "Підійде на розміри S–XL",
+    "Pasuje na S–XL"
+   ]
+  ],
+  "source": "DWZFnhsCD-T",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "lace-shirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Фланелева сорочка з мереживом",
+   "Flanelowa koszula z koronką"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowa"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DW60C4DCOpc_0",
+     "DW60C4DCOpc_1",
+     "DW60C4DCOpc_2"
+    ]
+   },
+   {
+    "name": [
+     "Чорно-біла",
+     "Czarno-biała"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DWa5y50iOZc_0",
+     "DWa5y50iOZc_1",
+     "DWa5y50iOZc_2"
+    ]
+   },
+   {
+    "name": [
+     "Рожева",
+     "Różowa"
+    ],
+    "hex": "#e0508c",
+    "photos": [
+     "DZe9NR2iPBE_0",
+     "DZe9NR2iPBE_1",
+     "DZe9NR2iPBE_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Мереживо на рукавчиках та спинці робить її ще ніжнішою.",
+   "Koronka na rękawach i plecach dodaje jej delikatności."
+  ],
+  "details": [
+   [
+    "Фланель, Туреччина",
+    "Flanela, Turcja"
+   ],
+   [
+    "Універсальний розмір 42–46, обхват грудей до 120 см",
+    "Rozmiar uniwersalny 42–46, obwód biustu do 120 cm"
+   ],
+   [
+    "Поясок у комплекті",
+    "Pasek w zestawie"
+   ]
+  ],
+  "source": "DZe9NR2iPBE",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "transformer-shirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Сорочка-трансформер 3 в 1",
+   "Koszula transformer 3 w 1"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Сіро-рожева",
+     "Szaro-różowa"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DW8UTTviNrF_0",
+     "DW8UTTviNrF_1",
+     "DW8UTTviNrF_2"
+    ]
+   },
+   {
+    "name": [
+     "Шоколадна",
+     "Czekoladowa"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DV4BqSzCLEJ_0",
+     "DV4BqSzCLEJ_1",
+     "DV4BqSzCLEJ_2"
+    ]
+   },
+   {
+    "name": [
+     "Синьо-шоколадна",
+     "Niebiesko-czekoladowa"
+    ],
+    "hex": "#1d2233",
+    "photos": [
+     "DZINTFriGRg_0",
+     "DZINTFriGRg_1",
+     "DZINTFriGRg_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Звичайна сорочка, сорочка з розрізами або жилетка — одна річ, безліч образів.",
+   "Klasyczna koszula, koszula z rozcięciami albo kamizelka — jedna rzecz, wiele stylizacji."
+  ],
+  "details": [
+   [
+    "Рукави відстібаються",
+    "Odpinane rękawy"
+   ],
+   [
+    "Універсальний розмір",
+    "Rozmiar uniwersalny"
+   ]
+  ],
+  "source": "DW8UTTviNrF",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "sequin-shirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Сорочка з блискітками під пояс",
+   "Koszula z brokatem pod pasek"
+  ],
+  "price": 145,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожева клітинка",
+     "Różowa krata"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DVqaOCtiNDT_0",
+     "DVqaOCtiNDT_1",
+     "DVqaOCtiNDT_2",
+     "DVqaOCtiNDT_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Хіт сезону з акцентною кишенькою — вільно або приталено.",
+   "Hit sezonu z akcentową kieszonką — luźno albo dopasowana."
+  ],
+  "details": [
+   [
+    "Пояс у комплекті",
+    "Pasek w zestawie"
+   ],
+   [
+    "Три кольори в наявності",
+    "Trzy kolory dostępne"
+   ]
+  ],
+  "source": "DVqaOCtiNDT",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "oversize-shirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Базова сорочка оверсайз",
+   "Bazowa koszula oversize"
+  ],
+  "price": 120,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Коричнева клітинка",
+     "Brązowa krata"
+    ],
+    "hex": "#8a6c58",
+    "photos": [
+     "DVW2GH_iKMf_0",
+     "DVW2GH_iKMf_1",
+     "DVW2GH_iKMf_2"
+    ]
+   },
+   {
+    "name": [
+     "Беж-клітинка",
+     "Beżowa krata"
+    ],
+    "hex": "#cbb59a",
+    "photos": [
+     "DVBwtLkiCMA_0",
+     "DVBwtLkiCMA_1",
+     "DVBwtLkiCMA_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Подовжена, з класичним коміром — впишеться у будь-який гардероб.",
+   "Wydłużona, z klasycznym kołnierzem — pasuje do każdej szafy."
+  ],
+  "details": [
+   [
+    "Застібка на ґудзики",
+    "Zapięcie na guziki"
+   ],
+   [
+    "Розміри S, M, L",
+    "Rozmiary S, M, L"
+   ]
+  ],
+  "source": "DVW2GH_iKMf",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "shirt-sweatshirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Світшот з імітацією сорочки",
+   "Bluza z imitacją koszuli"
+  ],
+  "price": 125,
+  "sizes": [
+   "XS–M",
+   "L–XXL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний / клітинка",
+     "Czarny / krata"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DVtuevliMvj_0",
+     "DVtuevliMvj_1",
+     "DVtuevliMvj_2",
+     "DVmCJaljL1m_0",
+     "DVmCJaljL1m_1",
+     "DVmCJaljL1m_2"
+    ]
+   },
+   {
+    "name": [
+     "Графіт / рожева клітинка",
+     "Grafit / różowa krata"
+    ],
+    "hex": "#4a4c51",
+    "photos": [
+     "DV0wWU0iBTh_0",
+     "DV0wWU0iBTh_1",
+     "DV0wWU0iBTh_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Стиль класичної сорочки та затишок улюбленої кофти.",
+   "Styl klasycznej koszuli i wygoda ulubionej bluzy."
+  ],
+  "details": [
+   [
+    "Фланель 100% котон",
+    "Flanela 100% bawełna"
+   ],
+   [
+    "Розміри XS–M, L–XXL",
+    "Rozmiary XS–M, L–XXL"
+   ]
+  ],
+  "source": "DVtuevliMvj",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "pleat-back-shirt",
+  "category": "shirts",
+  "also": [],
+  "name": [
+   "Біла сорочка з плісе",
+   "Biała koszula z plisą"
+  ],
+  "price": 140,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Білий",
+     "Biały"
+    ],
+    "hex": "#f7f5f2",
+    "photos": [
+     "DO1TqS2CAcw_0",
+     "DO1TqS2CAcw_1",
+     "DO1TqS2CAcw_2",
+     "DO1TqS2CAcw_3",
+     "DO1TqS2CAcw_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Ззаду тканина зібрана у вишукане плісе з подовженням.",
+   "Z tyłu tkanina zebrana w elegancką plisę z wydłużeniem."
+  ],
+  "details": [
+   [
+    "Пасує до джинсів і легінсів",
+    "Pasuje do jeansów i legginsów"
+   ]
+  ],
+  "source": "DO1TqS2CAcw",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "jumpsuit-dress",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Сукня-комбінезон",
+   "Sukienka-kombinezon"
+  ],
+  "price": 145,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DRNvlPziCuq_0",
+     "DRNvlPziCuq_1",
+     "DRNvlPziCuq_2",
+     "DRNvlPziCuq_3"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DRcCyeYCKfa_0",
+     "DRcCyeYCKfa_1",
+     "DRcCyeYCKfa_2",
+     "DRcCyeYCKfa_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Гаряча новинка і бестселер: стильно і сексуально.",
+   "Gorąca nowość i bestseller: stylowo i seksownie."
+  ],
+  "details": [
+   [
+    "Пояс із пряжкою",
+    "Pasek z klamrą"
+   ],
+   [
+    "Золоті ґудзики",
+    "Złote guziki"
+   ]
+  ],
+  "source": "DRNvlPziCuq",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "wrap-dress",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Сукня на запах",
+   "Sukienka kopertowa"
+  ],
+  "price": 150,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DR2WMhWiFhP_0",
+     "DR2WMhWiFhP_1",
+     "DR2WMhWiFhP_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Вишуканий образ на будь-яку вечірку чи свято.",
+   "Elegancka stylizacja na każdą imprezę."
+  ],
+  "details": [
+   [
+    "Драпірування і зав'язка",
+    "Drapowanie i wiązanie"
+   ]
+  ],
+  "source": "DR2WMhWiFhP",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "sequin-romper",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Комбінезон з паєтками",
+   "Kombinezon z cekinami"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DRe6LleCJey_0",
+     "DRe6LleCJey_1",
+     "DRe6LleCJey_2",
+     "DRe6LleCJey_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Святковий варіант на новорічні свята, корпоративи та вечірки.",
+   "Świąteczna opcja na sylwestra, firmowe imprezy i wieczory."
+  ],
+  "details": [
+   [
+    "Глибокий V-виріз",
+    "Głęboki dekolt V"
+   ]
+  ],
+  "source": "DRe6LleCJey",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "pleated-skort",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Спідниця плісе з шортами",
+   "Spódnica plisowana z szortami"
+  ],
+  "price": 140,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DR2ZWjniM7m_0",
+     "DR2ZWjniM7m_1",
+     "DR2ZWjniM7m_2",
+     "DR2ZWjniM7m_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Додасть образу елегантності та комфорту.",
+   "Doda stylizacji elegancji i wygody."
+  ],
+  "details": [
+   [
+    "Шорти під спідницею",
+    "Szorty pod spódnicą"
+   ],
+   [
+    "Пояс із пряжкою",
+    "Pasek z klamrą"
+   ]
+  ],
+  "source": "DR2ZWjniM7m",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "leather-skort",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Шкіряна спідниця-шорти",
+   "Skórzana spódnico-spodenki"
+  ],
+  "price": 130,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DR2MoLtCBif_0",
+     "DR2MoLtCBif_1",
+     "DR2MoLtCBif_2",
+     "Df7jVy8CORv_3",
+     "Df7jVy8CORv_1"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "Df7jVy8CORv_2",
+     "Df7jVy8CORv_0"
+    ]
+   }
+  ],
+  "lead": [
+   "Той самий трендовий фасон у шоколадному та чорному.",
+   "Modny fason w czekoladzie i czerni."
+  ],
+  "details": [
+   [
+    "Екошкіра",
+    "Ekoskóra"
+   ],
+   [
+    "Пояс у комплекті",
+    "Pasek w zestawie"
+   ]
+  ],
+  "source": "DR2MoLtCBif",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "plaid-dress",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Сукня в клітинку",
+   "Sukienka w kratę"
+  ],
+  "price": 160,
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Сіра клітинка",
+     "Szara krata"
+    ],
+    "hex": "#4a4c51",
+    "photos": [
+     "DVqWEd1iGaQ_0",
+     "DVqWEd1iGaQ_1",
+     "DVqWEd1iGaQ_2",
+     "DWEq1zLCN6r_0",
+     "DWEq1zLCN6r_1",
+     "DWEq1zLCN6r_2",
+     "DWEq1zLCN6r_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Підкреслює фігуру — для модного міського образу.",
+   "Podkreśla figurę — do miejskiej stylizacji."
+  ],
+  "details": [
+   [
+    "Пасує до лоферів, чобіт або підборів",
+    "Pasuje do mokasynów, kozaków i szpilek"
+   ],
+   [
+    "Кількість обмежена",
+    "Ilość ograniczona"
+   ]
+  ],
+  "source": "DVqWEd1iGaQ",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "old-money-dress",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Сукня Old Money",
+   "Sukienka Old Money"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DYHSWjkCJQu_0",
+     "DYHSWjkCJQu_1",
+     "DYHSWjkCJQu_2",
+     "DWlPno8CPoG_0",
+     "DWlPno8CPoG_1",
+     "DWlPno8CPoG_2",
+     "DWlPno8CPoG_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Неймовірно жіночна та елегантна, гарно підкреслює лінію талії.",
+   "Niezwykle kobieca i elegancka, podkreśla talię."
+  ],
+  "details": [
+   [
+    "Білий плісований поділ",
+    "Biały plisowany dół"
+   ]
+  ],
+  "source": "DYHSWjkCJQu",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "cloud-dress",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Плаття-хмаринка",
+   "Sukienka-chmurka"
+  ],
+  "price": null,
+  "sizes": [
+   "S/M",
+   "M/L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Білий",
+     "Biały"
+    ],
+    "hex": "#f7f5f2",
+    "photos": [
+     "DZfAU0dCBA2_0",
+     "DZfAU0dCBA2_1",
+     "DZfAU0dCBA2_2",
+     "DZfAU0dCBA2_3",
+     "DZfAU0dCBA2_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Легке, ніжне та вишукане — обʼємні елементи роблять силует невагомим.",
+   "Lekka i zwiewna — obszerne elementy dodają lekkości."
+  ],
+  "details": [
+   [
+    "Кольори: білий, чорний, блакитний, бежевий",
+    "Kolory: biały, czarny, błękitny, beżowy"
+   ]
+  ],
+  "source": "DZfAU0dCBA2",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "ruffle-dress",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Сукня з контрастними воланами",
+   "Sukienka z kontrastowymi falbanami"
+  ],
+  "price": 130,
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DUYLRsuCP22_0",
+     "DUYLRsuCP22_1",
+     "DUYLRsuCP22_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Сукня, що підкорює з першого погляду.",
+   "Sukienka, która zachwyca od pierwszego wejrzenia."
+  ],
+  "details": [
+   [
+    "Білий кант на воланах",
+    "Biała lamówka na falbanach"
+   ]
+  ],
+  "source": "DUYLRsuCP22",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "long-skort",
+  "category": "dresses",
+  "also": [],
+  "name": [
+   "Подовжена спідниця з шортами",
+   "Długa spódnica z szortami"
+  ],
+  "price": null,
+  "sizes": [
+   "42–44",
+   "46–48"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DZfCrB1CMf8_0",
+     "DZfCrB1CMf8_1",
+     "DZfCrB1CMf8_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Гарно поєднується як із кросівками, так і з босоніжками.",
+   "Pasuje zarówno do sneakersów, jak i sandałów."
+  ],
+  "details": [
+   [
+    "Мікродайвінг",
+    "Mikrodajwing"
+   ],
+   [
+    "Високий розріз",
+    "Wysokie rozcięcie"
+   ]
+  ],
+  "source": "DZfCrB1CMf8",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "drape-long",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Лонгслів з драпіруванням",
+   "Longsleeve z drapowaniem"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Білий",
+     "Biały"
+    ],
+    "hex": "#f7f5f2",
+    "photos": [
+     "DgCdYfqiN_0_0"
+    ]
+   },
+   {
+    "name": [
+     "Бордовий",
+     "Bordowy"
+    ],
+    "hex": "#5e1420",
+    "photos": [
+     "DgCdYfqiN_0_1"
+    ]
+   },
+   {
+    "name": [
+     "Бежевий",
+     "Beżowy"
+    ],
+    "hex": "#cbb59a",
+    "photos": [
+     "DgCdYfqiN_0_2"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DgCdYfqiN_0_3"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DgCdYfqiN_0_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Ефектне драпірування та золота фурнітура — виглядає дорого навіть із джинсами.",
+   "Efektowne drapowanie i złote okucie — wygląda drogo nawet z jeansami."
+  ],
+  "details": [
+   [
+    "Приталений силует",
+    "Dopasowany krój"
+   ],
+   [
+    "Пʼять кольорів",
+    "Pięć kolorów"
+   ]
+  ],
+  "source": "DgCdYfqiN_0",
+  "isNew": true,
+  "bestseller": false
+ },
+ {
+  "slug": "thumb-long",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Лонг з отвором для пальця",
+   "Longsleeve z otworem na kciuk"
+  ],
+  "price": 70,
+  "sizes": [
+   "One size (XS–L)"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожевий",
+     "Różowy"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DVW3IwLCF4-_0",
+     "DUgSWiPCOvk_2",
+     "DUgSWiPCOvk_1"
+    ]
+   },
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DVW3IwLCF4-_1"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DVW3IwLCF4-_2"
+    ]
+   },
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DVW3IwLCF4-_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Мʼякий еластичний трикотаж, що облягає фігуру та не просвічується.",
+   "Miękka, elastyczna dzianina, która przylega i nie prześwituje."
+  ],
+  "details": [
+   [
+    "Отвір для великого пальця",
+    "Otwór na kciuk"
+   ],
+   [
+    "Чотири кольори",
+    "Cztery kolory"
+   ]
+  ],
+  "source": "DVW3IwLCF4-",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "off-shoulder-long",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Лонгслів зі спущеними плечима",
+   "Longsleeve z opuszczonymi ramionami"
+  ],
+  "price": null,
+  "sizes": [
+   "42–46"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DViUwloiG87_0"
+    ]
+   },
+   {
+    "name": [
+     "Молочний",
+     "Mleczny"
+    ],
+    "hex": "#efe8dc",
+    "photos": [
+     "DViUwloiG87_1"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DViUwloiG87_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Ніжний трикотаж «масло» з відкритими плечима.",
+   "Delikatna dzianina „masło” z odkrytymi ramionami."
+  ],
+  "details": [
+   [
+    "Тканина: трикотаж масло",
+    "Tkanina: dzianina masło"
+   ],
+   [
+    "Розмір 42–46",
+    "Rozmiar 42–46"
+   ]
+  ],
+  "source": "DViUwloiG87",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "corset-sleeves",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Корсет з рукавами та шнурівкою",
+   "Gorset z rękawami i sznurowaniem"
+  ],
+  "price": 110,
+  "sizes": [
+   "S–M",
+   "L–XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожевий",
+     "Różowy"
+    ],
+    "hex": "#f2a7c3",
+    "photos": [
+     "DVB2hkVCKh4_0",
+     "DVB2hkVCKh4_1",
+     "DVB2hkVCKh4_2"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DVlnBNcCNDx_0",
+     "DVlnBNcCNDx_1",
+     "DVlnBNcCNDx_2",
+     "DVlnBNcCNDx_3"
+    ]
+   },
+   {
+    "name": [
+     "Білий",
+     "Biały"
+    ],
+    "hex": "#f7f5f2",
+    "photos": [
+     "DV1ULGECIaI_0",
+     "DV1ULGECIaI_1",
+     "DV1ULGECIaI_2",
+     "DV1ULGECIaI_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Тканина тримає форму, рукави додають легкості, а шнурівка — загадковості.",
+   "Tkanina trzyma formę, rękawy dodają lekkości, a sznurowanie — tajemnicy."
+  ],
+  "details": [
+   [
+    "Шнурівка на спинці",
+    "Sznurowanie na plecach"
+   ],
+   [
+    "Відкриті плечі",
+    "Odkryte ramiona"
+   ]
+  ],
+  "source": "DVB2hkVCKh4",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "body-zip",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Боді з коміром",
+   "Body z kołnierzem"
+  ],
+  "price": 110,
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DVBxyC0CJD__0",
+     "DVBxyC0CJD__1"
+    ]
+   }
+  ],
+  "lead": [
+   "Ідеально сідає по фігурі.",
+   "Idealnie dopasowuje się do sylwetki."
+  ],
+  "details": [
+   [
+    "Ніжний мікродайвінг",
+    "Delikatny mikrodajwing"
+   ],
+   [
+    "Кольори: молоко, чорний",
+    "Kolory: mleczny, czarny"
+   ]
+  ],
+  "source": "DVBxyC0CJD_",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "waist-long",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Лонг з акцентом на талії",
+   "Longsleeve z akcentem w talii"
+  ],
+  "price": 110,
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Білий",
+     "Biały"
+    ],
+    "hex": "#f7f5f2",
+    "photos": [
+     "DUiZsBViI9N_0",
+     "DUiZsBViI9N_1",
+     "DUiZsBViI9N_2",
+     "DUiZsBViI9N_3",
+     "DUiZsBViI9N_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Неймовірний лонг для тих, хто хоче чогось особливого.",
+   "Wyjątkowy longsleeve dla tych, które chcą czegoś szczególnego."
+  ],
+  "details": [
+   [
+    "Асиметричний низ",
+    "Asymetryczny dół"
+   ],
+   [
+    "Три кольори",
+    "Trzy kolory"
+   ]
+  ],
+  "source": "DUiZsBViI9N",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "frill-long",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Лонгслів з живими краями",
+   "Longsleeve z falbankami"
+  ],
+  "price": 110,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Червоний",
+     "Czerwony"
+    ],
+    "hex": "#c62a2a",
+    "photos": [
+     "DVqYi0zCFsV_1",
+     "DVqYi0zCFsV_0"
+    ]
+   }
+  ],
+  "lead": [
+   "Ті самі нашумілі лонгсліви — фігурні краї додають ніжності.",
+   "Te głośne longsleeve'y — falowane brzegi dodają lekkości."
+  ],
+  "details": [
+   [
+    "Мʼякий еластичний трикотаж",
+    "Miękka, elastyczna dzianina"
+   ]
+  ],
+  "source": "DVqYi0zCFsV",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "hoodie-bestseller",
+  "category": "tops",
+  "also": [],
+  "name": [
+   "Худі з написом",
+   "Bluza z napisem"
+  ],
+  "price": 150,
+  "sizes": [
+   "One size (S–L)"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Рожевий",
+     "Różowy"
+    ],
+    "hex": "#e0508c",
+    "photos": [
+     "DUgF-XUCD5y_0",
+     "DUgF-XUCD5y_1",
+     "DUgF-XUCD5y_2",
+     "DUgF-XUCD5y_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Неймовірний бестселер — улюблений вайб тепер у худі.",
+   "Bestseller — ulubiony vibe teraz w bluzie."
+  ],
+  "details": [
+   [
+    "Кольори: білий, рожевий, графіт",
+    "Kolory: biały, różowy, grafit"
+   ]
+  ],
+  "source": "DUgF-XUCD5y",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "leather-pants",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Шкіряні теплі штани",
+   "Ciepłe skórzane spodnie"
+  ],
+  "price": 120,
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DRMc-vkCGdU_0",
+     "DRMc-vkCGdU_1",
+     "DRMc-vkCGdU_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Тренд сезону — неймовірний блиск і стиль.",
+   "Trend sezonu — połysk i styl."
+  ],
+  "details": [
+   [
+    "Прямий широкий крій",
+    "Prosty szeroki krój"
+   ],
+   [
+    "Утеплені",
+    "Ocieplane"
+   ]
+  ],
+  "source": "DRMc-vkCGdU",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "stirrup-leggings",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Утягуючі легінси на штрипці",
+   "Modelujące legginsy ze strzemiączkami"
+  ],
+  "price": 95,
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DPB5Dz-CFCt_0",
+     "DPB5Dz-CFCt_1",
+     "DPB5Dz-CFCt_2",
+     "DPB5Dz-CFCt_3",
+     "DPB5Dz-CFCt_4",
+     "DOzGCVaCJqd_0",
+     "DOzGCVaCJqd_1"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DSNpgVMiEsY_1",
+     "DSNpgVMiEsY_2",
+     "DSNpgVMiEsY_0"
+    ]
+   }
+  ],
+  "lead": [
+   "Ті самі легінси, які не потрібно постійно підтягувати.",
+   "Legginsy, których nie trzeba ciągle podciągać."
+  ],
+  "details": [
+   [
+    "Коригуючий ефект",
+    "Efekt modelujący"
+   ],
+   [
+    "Щільна еластична тканина",
+    "Gęsta, elastyczna tkanina"
+   ],
+   [
+    "Є утеплена модель",
+    "Dostępny model ocieplany"
+   ]
+  ],
+  "source": "DPB5Dz-CFCt",
+  "isNew": false,
+  "bestseller": true
+ },
+ {
+  "slug": "chocolate-trousers",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Класичні брюки",
+   "Klasyczne spodnie"
+  ],
+  "price": 140,
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Шоколад",
+     "Czekoladowy"
+    ],
+    "hex": "#4a2e22",
+    "photos": [
+     "DO1SZ4PCCRS_0",
+     "DO1SZ4PCCRS_1",
+     "DO1SZ4PCCRS_2",
+     "DO1SZ4PCCRS_3"
+    ]
+   }
+  ],
+  "lead": [
+   "Класичні брюки у шоколадному кольорі — тренд цієї осені.",
+   "Klasyczne spodnie w kolorze czekolady — trend tej jesieni."
+  ],
+  "details": [
+   [
+    "Ремінь окремо — 30 zł (чорний / коричневий)",
+    "Pasek osobno — 30 zł (czarny / brązowy)"
+   ]
+  ],
+  "source": "DO1SZ4PCCRS",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "dark-jeans",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Темні джинси",
+   "Ciemne jeansy"
+  ],
+  "price": 160,
+  "sizes": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Темний денім",
+     "Ciemny denim"
+    ],
+    "hex": "#2b3550",
+    "photos": [
+     "DO1cMWJiJty_0",
+     "DO1cMWJiJty_1",
+     "DO1cMWJiJty_2",
+     "DO1cMWJiJty_3",
+     "DO1cMWJiJty_4"
+    ]
+   }
+  ],
+  "lead": [
+   "Ідеальна посадка, популярний колір, неймовірна якість і еластичність.",
+   "Idealny krój, modny kolor, świetna jakość i elastyczność."
+  ],
+  "details": [
+   [
+    "Висока посадка",
+    "Wysoki stan"
+   ],
+   [
+    "Широкі штанини",
+    "Szerokie nogawki"
+   ]
+  ],
+  "source": "DO1cMWJiJty",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "crystal-jeans",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Джинси зі стразами",
+   "Jeansy z kryształkami"
+  ],
+  "price": 185,
+  "sizes": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Графіт",
+     "Grafitowy"
+    ],
+    "hex": "#4a4c51",
+    "photos": [
+     "DSaY_AhiH5W_0",
+     "DSaY_AhiH5W_1",
+     "DSaY_AhiH5W_2"
+    ]
+   },
+   {
+    "name": [
+     "Коричневий",
+     "Brązowy"
+    ],
+    "hex": "#8a6c58",
+    "photos": [
+     "DSdbxGPCBBp_0",
+     "DSdbxGPCBBp_1",
+     "DSdbxGPCBBp_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Тренд сезону — підкреслять форми та додадуть сяйва.",
+   "Trend sezonu — podkreślą kształty i dodadzą blasku."
+  ],
+  "details": [
+   [
+    "Широкий крій",
+    "Szeroki krój"
+   ],
+   [
+    "Розміри 34–42",
+    "Rozmiary 34–42"
+   ]
+  ],
+  "source": "DSaY_AhiH5W",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "sparkle-jeans",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Джинси з блискітками",
+   "Jeansy z brokatem"
+  ],
+  "price": null,
+  "sizes": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Світлий денім",
+     "Jasny denim"
+    ],
+    "hex": "#8fa9c6",
+    "photos": [
+     "DWQbVxgiMdV_0",
+     "DWQbVxgiMdV_1",
+     "DWQbVxgiMdV_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Найтрендовіша модель на всі сезони — блиск спереду і ззаду.",
+   "Najmodniejszy model na każdy sezon — blask z przodu i z tyłu."
+  ],
+  "details": [
+   [
+    "Висока посадка",
+    "Wysoki stan"
+   ],
+   [
+    "Розміри 34 (XS) – 42 (XL)",
+    "Rozmiary 34 (XS) – 42 (XL)"
+   ]
+  ],
+  "source": "DWQbVxgiMdV",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "stretch-jeans",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Стрейчові джинси",
+   "Jeansy stretch"
+  ],
+  "price": 150,
+  "sizes": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Блакитний",
+     "Błękitny"
+    ],
+    "hex": "#8fa9c6",
+    "photos": [
+     "DVB1IlLCAz0_0",
+     "DVB1IlLCAz0_1",
+     "DVB1IlLCAz0_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Джинси, в яких ти будеш неймовірно стрункою.",
+   "Jeansy, w których wyglądasz niezwykle smukło."
+  ],
+  "details": [
+   [
+    "Підвороти",
+    "Podwinięcia"
+   ],
+   [
+    "Розміри 34–42",
+    "Rozmiary 34–42"
+   ]
+  ],
+  "source": "DVB1IlLCAz0",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "baggy-jeans",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Baggy джинси з потертостями",
+   "Jeansy baggy z przetarciami"
+  ],
+  "price": null,
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Блакитний",
+     "Błękitny"
+    ],
+    "hex": "#8fa9c6",
+    "photos": [
+     "DZmc5GKiJ38_0",
+     "DZmc5GKiJ38_1",
+     "DZmc5GKiJ38_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Хіт сезону: трендовий baggy крій та стильні потертості.",
+   "Hit sezonu: modny krój baggy i przetarcia."
+  ],
+  "details": [
+   [
+    "Візуально подовжують ноги",
+    "Optycznie wydłużają nogi"
+   ],
+   [
+    "Кількість обмежена",
+    "Ilość ograniczona"
+   ]
+  ],
+  "source": "DZmc5GKiJ38",
+  "isNew": false,
+  "bestseller": false
+ },
+ {
+  "slug": "track-pants",
+  "category": "bottoms",
+  "also": [],
+  "name": [
+   "Штани з лампасами на блискавці",
+   "Spodnie z lampasami na suwak"
+  ],
+  "price": null,
+  "sizes": [
+   "One size"
+  ],
+  "colours": [
+   {
+    "name": [
+     "Сірий",
+     "Szary"
+    ],
+    "hex": "#8f8f8f",
+    "photos": [
+     "DYel5aeCDR1_0",
+     "DYel5aeCDR1_1",
+     "DYel5aeCDR1_2"
+    ]
+   },
+   {
+    "name": [
+     "Чорний",
+     "Czarny"
+    ],
+    "hex": "#111111",
+    "photos": [
+     "DYHvBllCDvS_0",
+     "DYHvBllCDvS_1",
+     "DYHvBllCDvS_2"
+    ]
+   }
+  ],
+  "lead": [
+   "Можна носити вільно — палацо, або затягнути резинками — джогери.",
+   "Możesz nosić luźno jak palazzo albo ściągnąć jak joggery."
+  ],
+  "details": [
+   [
+    "Двонитка",
+    "Dresówka dwunitkowa"
+   ],
+   [
+    "Лампаси на робочій блискавці",
+    "Lampasy na działającym suwaku"
+   ]
+  ],
+  "source": "DYel5aeCDR1",
+  "isNew": false,
+  "bestseller": false
+ }
+]
